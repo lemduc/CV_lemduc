@@ -1,6 +1,6 @@
 # Duc Minh Le
 
-**System Security Engineer • Software Architecture Researcher • Software Repository Miner**
+**Engineering Director • System Security Engineer • Software Architecture Researcher • Software Repository Miner**
 
 📱 (+1) 551-263-5096 | ✉️ duclm.bk@gmail.com  
 🔗 [GitHub](https://github.com/lemduc) | [LinkedIn](https://linkedin.com/in/lemduc) | [Twitter](https://twitter.com/lemduc)
@@ -9,14 +9,18 @@
 
 ## Summary
 
-Blends research experience in Software Engineering, Data Mining, and System Security with diverse and practical trainings in the software industries of Vietnam, S.Korea and U.S. to offer solid skills in software design and development. Experiences include (1) mining software repositories/big data, (2) system security, (3) architecture design, recovery, and analysis, (4) software product line engineering.
+Engineering Director leading software organizations, building on 8+ years of technical leadership in authentication systems and cloud-native security at Bloomberg. Blends research experience in Software Engineering, Data Mining, and System Security with diverse and practical trainings in the software industries of Vietnam, S.Korea and U.S. to offer solid skills in software design, development, and engineering leadership. Experiences include (1) leading and scaling engineering teams, (2) mining software repositories/big data, (3) system security, (4) architecture design, recovery, and analysis, (5) software product line engineering.
 
 ---
 
 ## Work Experience
 
+### **Vinsmart Future** | Engineering Director
+**Hanoi, Vietnam | June 2026 - PRESENT**
+- Lead engineering organization, setting technical strategy and direction
+
 ### **Bquant by Bloomberg L.P.** | Senior Software Engineer
-**New York, U.S. | Oct. 2025 - PRESENT**
+**New York, U.S. | Oct. 2025 - May 2026**
 - Focusing on authentication, identity, and cloud-native security
 
 ### **Bloomberg L.P.** | Senior Software Engineer
