@@ -78,10 +78,14 @@ The repository uses a modular architecture:
 - `cv/` - Content sections for the full CV
 - `cv_short/` - Content sections for the short CV
 - `cv_staff/` - Content sections for the staff-level CV
+- `coverletter/` - Content sections for the cover letter
+- `shared/` - Sections reused across variants (research, patents, honors, education);
+  used by the full and staff CVs
 - `awesome-cv.cls` - LaTeX class file for styling
 - `fonts/` - Custom fonts used by the template
 
-To modify content, edit the corresponding `.tex` files in each directory.
+To modify content, edit the corresponding `.tex` files in each directory. Sections in
+`shared/` are inherited by `cv.tex` and `cv_staff.tex`, so edit them once to update both.
 
 ## Development Workflow
 
@@ -144,4 +148,4 @@ Since PDFs are now gitignored, use GitHub Releases or Actions artifacts to downl
 
 Template: [Awesome-CV](https://github.com/posquit0/Awesome-CV) by Claud D. Park, licensed under CC BY-SA 4.0
 
-Updated: November 2025
+Updated: June 2026

@@ -47,27 +47,46 @@ LaTeX build artifacts (`.aux`, `.log`, `.synctex.gz`, `.fls`, `.fdb_latexmk`, `.
 
 ### Document Structure
 
-The repository uses a modular architecture where each main document (cv.tex, cv_short.tex, cv_staff.tex) imports content sections from subdirectories:
+The repository uses a modular architecture where each main document
+(cv.tex, cv_short.tex, cv_staff.tex, coverletter.tex) imports content sections via
+`\input{}`. Sections live in one of two kinds of directories:
 
-- **cv.tex** → includes sections from `cv/` directory
+- **Variant directories** (`cv/`, `cv_short/`, `cv_staff/`, `coverletter/`) — hold
+  sections written specifically for that document variant.
+- **`shared/` directory** — holds sections reused verbatim across variants:
+  `research.tex`, `patents.tex`, `honors.tex`, `education.tex`. Edit a file here
+  once and every variant that inputs it picks up the change. **cv.tex** and
+  **cv_staff.tex** pull these from `shared/`; **cv_short.tex** deliberately keeps
+  its own shorter copies in `cv_short/` instead.
+
+Per-variant breakdown:
+
+- **cv.tex** → `cv/` + `shared/`
   - Full curriculum vitae with comprehensive details
-  - Includes: summary, experience, research, patents, pubs, honors, education
-  - Optional sections (commented out): services, skills, courses, presentation, extracurricular, writing, committees
+  - Active inputs: `cv/summary`, `cv/experience`, `shared/research`,
+    `shared/patents`, `cv/pubs`, `shared/honors`, `shared/education`
+  - Optional (commented out): `cv/services`, `cv/skills`, `cv/courses`,
+    `cv/presentation`, `cv/extracurricular`, `cv/writing`, `cv/committees`
 
-- **cv_short.tex** → includes sections from `cv_short/` directory
+- **cv_short.tex** → `cv_short/` (+ a few optional `cv/` sections)
   - Condensed version emphasizing education and skills
-  - Includes: summary, education, experience, skills, courses, honors
-  - Optional sections (commented out): research, pubs
+  - Active inputs: `cv_short/summary`, `cv_short/education`, `cv_short/experience`,
+    `cv_short/skills`, `cv_short/courses`, `cv_short/honors`
+  - Optional (commented out): `cv_short/research`, `cv_short/pubs`,
+    `cv/presentation`, `cv/extracurricular`, `cv/writing`, `cv/committees`
+  - Note: uses its **own** education/honors/research in `cv_short/`, not `shared/`
 
-- **cv_staff.tex** → includes sections from `cv_staff/` directory
+- **cv_staff.tex** → `cv_staff/` + `shared/`
   - Staff-level CV for senior/principal engineer roles
-  - Includes: summary, experience, skills, patents, research, honors, education
+  - Active inputs: `cv_staff/summary`, `cv_staff/experience`, `cv_staff/skills`,
+    `shared/patents`, `shared/research`, `shared/honors`, `shared/education`
   - Focus: Leadership impact and technical expertise
-  - Optional sections (commented out): pubs
+  - Optional (commented out): `cv_staff/pubs`
 
-- **coverletter.tex** → customizable cover letter template
-  - Personal information matches CV
-  - Placeholder sections for customization per job application
+- **coverletter.tex** → `coverletter/` directory
+  - Modular cover letter; personal information matches the CV
+  - Active inputs: `coverletter/about_me`, `coverletter/why_position`,
+    `coverletter/what_i_bring` — edit these per job application
 
 ### Configuration
 
@@ -84,6 +103,10 @@ Each main `.tex` file contains:
 When editing the CV:
 - **Personal details**: Edit the preamble of the main .tex file (lines 54-69 in cv.tex)
 - **Content sections**: Edit the corresponding .tex file in cv/, cv_short/, or cv_staff/ directories
+- **Shared sections** (research, patents, honors, education): Edit the file in
+  `shared/` — changes propagate to cv.tex and cv_staff.tex at once. (cv_short.tex
+  is intentionally not wired to `shared/`; edit `cv_short/` for it.)
+- **Cover letter**: Edit the section files in `coverletter/` per application
 - **Layout/spacing**: Adjust `\vspace{}` commands between sections in the main file
 - **Sections included**: Comment/uncomment `\input{}` lines in the main file
 - **Color scheme**: Change `\colorlet{awesome}{awesome-red}` to other Awesome-CV colors
@@ -91,14 +114,20 @@ When editing the CV:
 
 ### Section Files
 
-Each section file (e.g., `cv/experience.tex`, `cv/pubs.tex`) contains LaTeX content for that specific CV section. These files use Awesome-CV custom environments and commands defined in `awesome-cv.cls`.
+Each section file (e.g., `cv/experience.tex`, `cv/pubs.tex`, `shared/education.tex`,
+`coverletter/about_me.tex`) contains LaTeX content for that specific section. These
+files use Awesome-CV custom environments and commands defined in `awesome-cv.cls`.
+Files under `shared/` are designed to be variant-agnostic so they can be `\input`
+by more than one main document.
 
 ## Quality Assurance
 
 ### LaTeX Linting
 
 The repository includes automated LaTeX linting with `chktex`:
-- **GitHub Actions**: Automatically lints `.tex` files on every push
+- **GitHub Actions**: Lints the three main files (`cv.tex`, `cv_short.tex`, `cv_staff.tex`)
+  on every push. Lint is **non-blocking** (`|| true` + `continue-on-error`) — it reports
+  warnings but never fails the build.
 - **Local usage**: Run `chktex -q -n 1 -n 2 -n 3 -n 8 -n 13 -n 25 -n 36 cv.tex`
 - Disabled warnings: 1, 2, 3, 8, 13, 25, 36 (common false positives in CV templates)
 
@@ -119,9 +148,10 @@ Pre-commit hooks prevent common mistakes:
 
 The CI/CD workflow (`.github/workflows/build-cv.yml`):
 - Triggers on push to master and pull requests
-- Lints all LaTeX files with chktex
-- Builds all CV variants (cv, cv_short, coverletter)
-- Uploads PDFs as artifacts (90-day retention)
+- Lints `cv.tex`, `cv_short.tex`, `cv_staff.tex` with chktex (non-blocking, see above)
+- Builds all four variants: `cv`, `cv_short`, `cv_staff`, `coverletter` (the coverletter
+  step is `continue-on-error`, so its failure does not fail the build)
+- Uploads the four PDFs as artifacts (90-day retention)
 - Can be manually triggered via workflow_dispatch
 
 ### Release Automation
@@ -148,6 +178,9 @@ git push origin master --tags
 - `awesome-cv.cls` - Awesome-CV class file defining document structure and styling
 - `fontawesome.sty` - FontAwesome icon package for social media icons
 - `fonts/` - Custom font files used by the template
+- `shared/` - Section files reused across variants (research, patents, honors, education)
+- `cv/`, `cv_short/`, `cv_staff/` - Variant-specific section files
+- `coverletter/` - Modular cover letter section files
 - `version.tex` - Centralized version and date information
 - `Makefile` - Build automation and common tasks
 - `update-version.sh` - Script to update version/date
