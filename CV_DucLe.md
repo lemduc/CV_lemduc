@@ -9,7 +9,7 @@
 
 ## Summary
 
-Engineering Director leading software organizations, building on 8+ years of technical leadership in authentication systems and cloud-native security at Bloomberg. Blends research experience in Software Engineering, Data Mining, and System Security with diverse and practical trainings in the software industries of Vietnam, S.Korea and U.S. to offer solid skills in software design, development, and engineering leadership. Experiences include (1) leading and scaling engineering teams, (2) mining software repositories/big data, (3) system security, (4) architecture design, recovery, and analysis, (5) software product line engineering.
+Engineering Director leading software organizations in Vietnam, building on 8+ years of technical leadership in authentication systems and cloud-native security at Bloomberg in New York and London. Blends research experience in Software Engineering, Data Mining, and System Security with diverse and practical trainings in the software industries of Vietnam, S.Korea and U.S. to offer solid skills in software design, development, and engineering leadership. Experiences include (1) leading and scaling engineering teams, (2) mining software repositories/big data, (3) system security, (4) architecture design, recovery, and analysis, (5) software product line engineering.
 
 ---
 
@@ -17,7 +17,8 @@ Engineering Director leading software organizations, building on 8+ years of tec
 
 ### **Vinsmart Future** | Engineering Director
 **Hanoi, Vietnam | June 2026 - PRESENT**
-- Lead engineering organization, setting technical strategy and direction
+- Lead the engineering organization, setting technical strategy and direction across product and platform teams
+- Build and scale engineering teams, establishing best practices for architecture, security, and delivery
 
 ### **Bquant by Bloomberg L.P.** | Senior Software Engineer
 **New York, U.S. | Oct. 2025 - May 2026**
@@ -50,6 +51,15 @@ Engineering Director leading software organizations, building on 8+ years of tec
 **Seoul, S.Korea | Sep. 2012 - Jun. 2013**
 - Designed the server architecture of HandyUC 5.0, a platform providing various types of communication to enterprises, including email, instant messaging, and video conferencing
 - Implemented communication protocols of HandyUC, including XMPP protocol, Handysoft's legacy protocol, and a Http-based protocol
+
+---
+
+## Open-Source Projects
+
+### **[arcade-agent](https://arcade-agent.dev/)** | Creator & Maintainer
+**[github.com/lemduc/arcade-agent](https://github.com/lemduc/arcade-agent) | Mar. 2026 - PRESENT**
+- Framework-agnostic Python tool library for software architecture analysis — parsing, architecture recovery, architectural smell detection, quality metrics, and version-to-version comparison; the successor to the ARCADE research workbench
+- Exposes architecture recovery to AI coding agents over MCP, giving them bounded architectural context, and detects architectural drift in CI
 
 ---
 
@@ -96,9 +106,17 @@ Engineering Director leading software organizations, building on 8+ years of tec
 **IEEE International Conference on Software Architecture (ICSA 2021) | Stuttgart, Germany | March 2021**
 - Authors: Duc M. Le, Suhrid Karthik, Marcelo Schmitt Laser, Nenad Medvidovic
 
-### **Arcade: an extensible workbench for architecture recovery, change, and decay evaluation**
-**ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2021) | Sacramento, U.S. | Nov. 2020**
+### **Architectural Archipelagos: Technical Debt in Long-Lived Software Research Platforms**
+**IEEE/ACM International Conference on Technical Debt (TechDebt 2021) | Virtual Event | May 2021**
 - Authors: Marcelo Schmitt Laser, Duc M. Le, Joshua Garcia, Nenad Medvidovic
+
+### **Arcade: an extensible workbench for architecture recovery, change, and decay evaluation**
+**ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2020) | Sacramento, U.S. | Nov. 2020**
+- Authors: Marcelo Schmitt Laser, Duc M. Le, Joshua Garcia, Nenad Medvidovic
+
+### **An Empirical Study of Architectural Decay in Open-Source Software Systems**
+**IEEE International Conference on Software Architecture (ICSA 2018) | Seattle, U.S. | Apr. 2018 — Best Paper Award**
+- Authors: Duc M. Le, Daniel Link, Arman Shahbazian, Nenad Medvidovic
 
 ### **A Large-Scale Study of Architectural Evolution in Open-Source Software Systems**
 **Empirical Software Engineering (EMSE) Journal | U.S. | Jun. 2017**
@@ -115,6 +133,17 @@ Engineering Director leading software organizations, building on 8+ years of tec
 ### **Validating consistency between feature model and its implementation**
 **13th International Conference on Software Reuse (ICSR) | Pisa, Italy | Jun. 2013**
 - Authors: Duc M. Le, Lee Hyesun, Kyo C. Kang, Keun Lee
+
+---
+
+## Presentations
+
+### **Lessons Learned on the Road to Educating Your IAM Clients**
+**Identiverse 2024 | U.S. | May 2024**
+- [Watch the recording](https://www.youtube.com/watch?v=0LWC0AGyPwU)
+
+### **A talk on the latest features in the Authentication domain**
+**Bloomberg Developer Conference 2024 (internal) | U.S. | Oct. 2024**
 
 ---
 
@@ -153,13 +182,17 @@ Engineering Director leading software organizations, building on 8+ years of tec
 
 ## Skills
 
-**Programming:** Java (Proficient), Python, Linux Shell, PHP, JavaScript, C/C++
+**Identity & Security:** SAML, OAuth 2.0, OpenID Connect, SSO, FIDO2/WebAuthn & passkeys, Non-human & workload identity, Zero-trust architecture, Threat modeling, eKYC
 
-**Frameworks:** SAML, OAuth2, Open ID, Spark, Spring, OSGi, EMF, GWT, Joomla, Liferay, Microsoft Azure
+**Programming:** Java (Proficient), Python, TypeScript/JavaScript, Linux Shell, C/C++
+
+**Platforms & Frameworks:** Spring, Kubernetes, AWS, Microsoft Azure, Cloudflare Workers, React, Spark, OSGi, EMF
+
+**AI Engineering:** LLM application development, Model Context Protocol (MCP), Agent tooling, Prompt-injection & agent security
 
 **Databases:** MySQL, MongoDB
 
-**Others:** Agile Development, CI/CD, LaTeX, SVN, Git, Asterisk PBX
+**Others:** Engineering leadership, Agile Development, CI/CD, Mining software repositories, LaTeX, Git
 
 ---
 
@@ -173,7 +206,11 @@ Software Testing | Decision Support Systems | Advanced Operating Systems | Infor
 
 ## Services
 
-### **IEEE Transaction of Software Engineering Journal** | Review Board Member
+### **HARMONY 2026** | Program Committee Member
+**Co-located with CHASE 2026 | 2026**
+- International Workshop on Human-centered AI Research for Mental Health
+
+### **IEEE Transactions on Software Engineering** | Review Board Member
 **U.S. | Oct. 2021 - PRESENT**
 
 ### **Vietnam Journal of Science** | IT administrator

@@ -63,23 +63,25 @@ Per-variant breakdown:
 
 - **cv.tex** → `cv/` + `shared/`
   - Full curriculum vitae with comprehensive details
-  - Active inputs: `cv/summary`, `cv/experience`, `shared/research`,
-    `shared/patents`, `cv/pubs`, `shared/honors`, `shared/education`
-  - Optional (commented out): `cv/services`, `cv/skills`, `cv/courses`,
-    `cv/presentation`, `cv/extracurricular`, `cv/writing`, `cv/committees`
+  - Active inputs: `cv/summary`, `cv/experience`, `cv/projects`, `shared/research`,
+    `shared/patents`, `cv/pubs`, `shared/honors`, `shared/education`, `cv/skills`,
+    `cv/presentation`, `cv/services`
+  - Optional (commented out): `cv/courses`, `cv/extracurricular`, `cv/writing`,
+    `cv/committees`
 
 - **cv_short.tex** → `cv_short/` (+ a few optional `cv/` sections)
   - Condensed version emphasizing education and skills
   - Active inputs: `cv_short/summary`, `cv_short/education`, `cv_short/experience`,
-    `cv_short/skills`, `cv_short/courses`, `cv_short/honors`
+    `cv_short/projects`, `cv_short/skills`, `cv_short/courses`, `cv_short/honors`
   - Optional (commented out): `cv_short/research`, `cv_short/pubs`,
     `cv/presentation`, `cv/extracurricular`, `cv/writing`, `cv/committees`
   - Note: uses its **own** education/honors/research in `cv_short/`, not `shared/`
 
 - **cv_staff.tex** → `cv_staff/` + `shared/`
   - Staff-level CV for senior/principal engineer roles
-  - Active inputs: `cv_staff/summary`, `cv_staff/experience`, `cv_staff/skills`,
-    `shared/patents`, `shared/research`, `shared/honors`, `shared/education`
+  - Active inputs: `cv_staff/summary`, `cv_staff/experience`, `cv_staff/projects`,
+    `cv_staff/skills`, `shared/patents`, `shared/research`, `shared/honors`,
+    `shared/education`
   - Focus: Leadership impact and technical expertise
   - Optional (commented out): `cv_staff/pubs`
 
