@@ -148,4 +148,4 @@ Since PDFs are now gitignored, use GitHub Releases or Actions artifacts to downl
 
 Template: [Awesome-CV](https://github.com/posquit0/Awesome-CV) by Claud D. Park, licensed under CC BY-SA 4.0
 
-Updated: September 2026
+Updated: December 2026
