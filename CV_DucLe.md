@@ -9,7 +9,7 @@
 
 ## Summary
 
-Engineering Director leading software organizations in Vietnam, building on 8+ years of technical leadership in authentication systems and cloud-native security at Bloomberg in New York and London. Blends research experience in Software Engineering, Data Mining, and System Security with diverse and practical trainings in the software industries of Vietnam, S.Korea and U.S. to offer solid skills in software design, development, and engineering leadership. Experiences include (1) leading and scaling engineering teams, (2) mining software repositories/big data, (3) system security, (4) architecture design, recovery, and analysis, (5) software product line engineering.
+Engineering Director leading a shared identity platform in Vietnam, building on nearly eight years in authentication systems and cloud-native security at Bloomberg in New York and London. Blends research experience in Software Engineering, Data Mining, and System Security with diverse and practical trainings in the software industries of Vietnam, S.Korea and U.S. to offer solid skills in software design, development, and engineering leadership. Experiences include (1) leading and scaling engineering teams, (2) mining software repositories/big data, (3) system security, (4) architecture design, recovery, and analysis, (5) software product line engineering.
 
 ---
 
@@ -17,7 +17,7 @@ Engineering Director leading software organizations in Vietnam, building on 8+ y
 
 ### **Vinsmart Future** | Engineering Director
 **Hanoi, Vietnam | June 2026 - PRESENT**
-- Lead the engineering organization, setting technical strategy and direction across product and platform teams
+- Lead the engineering team behind a shared identity platform for customers and employees, setting its technical strategy and direction
 - Build and scale engineering teams, establishing best practices for architecture, security, and delivery
 
 ### **Bquant by Bloomberg L.P.** | Senior Software Engineer
@@ -57,7 +57,7 @@ Engineering Director leading software organizations in Vietnam, building on 8+ y
 ## Open-Source Projects
 
 ### **[arcade-agent](https://arcade-agent.dev/)** | Creator & Maintainer
-**[github.com/lemduc/arcade-agent](https://github.com/lemduc/arcade-agent) | Mar. 2026 - PRESENT**
+**[github.com/arcade-agent/arcade-agent](https://github.com/arcade-agent/arcade-agent) | Mar. 2026 - PRESENT**
 - Framework-agnostic Python tool library for software architecture analysis — parsing, architecture recovery, architectural smell detection, quality metrics, and version-to-version comparison; the successor to the ARCADE research workbench
 - Exposes architecture recovery to AI coding agents over MCP, giving them bounded architectural context, and detects architectural drift in CI
 
@@ -102,6 +102,10 @@ Engineering Director leading software organizations in Vietnam, building on 8+ y
 
 ## Selected Publications
 
+### **ARCADE-Agent: Checking Architecture Before Coding Agents Erode It**
+**IEEE/ACM International Conference on Software Engineering (ICSE 2027), Tool Demonstration and Data Showcase track | Dublin, Ireland | 2027 (to appear)**
+- Authors: Duc Minh Le, Tony Nguyen, Saad Shafiq, Joshua Garcia, Nenad Medvidovic
+
 ### **Architectural Decay as Predictor of Issue-and Change-Proneness**
 **IEEE International Conference on Software Architecture (ICSA 2021) | Stuttgart, Germany | March 2021**
 - Authors: Duc M. Le, Suhrid Karthik, Marcelo Schmitt Laser, Nenad Medvidovic
@@ -138,6 +142,9 @@ Engineering Director leading software organizations in Vietnam, building on 8+ y
 
 ## Presentations
 
+### **When Architecture Decays (guest lecture)**
+**VinUniversity | Hanoi, Vietnam | Oct. 2026**
+
 ### **Lessons Learned on the Road to Educating Your IAM Clients**
 **Identiverse 2024 | U.S. | May 2024**
 - [Watch the recording](https://www.youtube.com/watch?v=0LWC0AGyPwU)
@@ -162,7 +169,7 @@ Engineering Director leading software organizations in Vietnam, building on 8+ y
 ## Education
 
 ### **University of Southern California (USC)** | PhD in Computer Science
-**Los Angeles, U.S. | Aug. 2013 - Dec. 2018**
+**Los Angeles, U.S. | Aug. 2013 - Jul. 2018**
 - Software Architecture Research Group (SoftArch)
 - Advisor: Prof. Nenad Medvidović
 - GPA: 3.87/4.00
