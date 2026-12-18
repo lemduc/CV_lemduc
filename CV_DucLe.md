@@ -3,7 +3,7 @@
 **Engineering Director • System Security Engineer • Software Architecture Researcher • Software Repository Miner**
 
 📱 (+1) 551-263-5096 | ✉️ duclm.bk@gmail.com  
-🔗 [GitHub](https://github.com/lemduc) | [LinkedIn](https://linkedin.com/in/lemduc) | [Twitter](https://twitter.com/lemduc)
+🔗 [lemduc.com](https://lemduc.com) | [GitHub](https://github.com/lemduc) | [LinkedIn](https://linkedin.com/in/lemduc) | [Twitter](https://twitter.com/lemduc)
 
 ---
 
